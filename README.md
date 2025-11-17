@@ -2,7 +2,7 @@
 
 Email: [mabidiqbalk@gmail.com](mailto:mabidiqbalk@gmail.com)  
 Phone: +923327233828  
-Skype: abid.iqbal78  
+Linkedin: https://www.linkedin.com/in/abidiqbal1/
 
 ---
 
