@@ -1,7 +1,8 @@
 # Muhammad Abid - Fullstack Engineer
 
 Email: [mabidiqbalk@gmail.com](mailto:mabidiqbalk@gmail.com)  
-Phone: +923327233828  
+Phone: +923327233828
+Whatsapp: https://wa.me/923327233828
 Linkedin: https://www.linkedin.com/in/abidiqbal1/
 
 ---
