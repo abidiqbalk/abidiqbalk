@@ -20,7 +20,7 @@ I am a Principal Software Engineer with over 10+ years of experience specializin
 - **NodeJS, Express**
 - **Python**
 - **REST APIs, GraphQL**
-- **PostgreSQL, MySQL, MS SQL Server, MongoDB, Elastic Search, Redis**
+- **PostgreSQL, Singlestore, MySQL, MS SQL Server, MongoDB, Elastic Search, Typesense, Redis**
 
 ### Frontend Development
 - **ReactJS, Redux**
@@ -29,7 +29,7 @@ I am a Principal Software Engineer with over 10+ years of experience specializin
 - **HTML5, CSS3, Bootstrap5, Foundation, TailwindCSS**
 
 ### DevOps & Tools
-- **Git, GitHub, Heroku**
+- **Git, GitHub, DockerHub, Heroku, Kamal**
 - **Amazon EC2, CloudFront, AWS Lambda**
 - **Apache Cordova**
 - **RSpec, Capybara, Selenium, Cucumber**
@@ -43,6 +43,8 @@ I am a Principal Software Engineer with over 10+ years of experience specializin
   
 ### Others
 - **FHIR Resources**
+- **GDPR**
+- **HIPAA Compliance**
 - **SOAP, XML, JSON**
   
 ---
@@ -58,7 +60,7 @@ Here are some of the notable projects I have worked on:
 - [**VeloPro**](https://www.velopro.bike/) - An online platform that offers personalized, adaptive cycling training programs.
 - [**Concept Health**](https://concepthealth.co.uk/) - A healthcare platform.
 - [**Enriched Schools**](https://enrichedschools.com/) - A platform connecting schools with substitute teachers.
-- [**CE Files**](https://cefiles.com/) - An online register of CE marked products.
+- [**Lunasyncapp**](https://www.lunasyncapp.com/) - AI-powered hormone coach — created for the real ups & downs of cycles, PMS, PCOS, endometriosis, and mood shifts.
 - [**Breeze Tech**](https://breezetech.co.uk/) - A tech support platform.
 - [**eFuse**](https://efuse.gg/) - A portal aggregating eSports news and opportunities.
 - [**Acast**](https://acast.sa/) - Connecting artists with production houses.
