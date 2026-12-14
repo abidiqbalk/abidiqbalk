@@ -21,6 +21,7 @@ I am a Principal Software Engineer with over 10+ years of experience specializin
 - **NodeJS, Express**
 - **Python**
 - **REST APIs, GraphQL**
+- **Medallion Architecture, ETL/ELT pipelines using Python and dlt,**
 - **PostgreSQL, Singlestore, MySQL, MS SQL Server, MongoDB, Elastic Search, Typesense, Redis**
 
 ### Frontend Development
@@ -31,7 +32,7 @@ I am a Principal Software Engineer with over 10+ years of experience specializin
 
 ### DevOps & Tools
 - **Git, GitHub, DockerHub, Heroku, Kamal**
-- **Amazon EC2, CloudFront, AWS Lambda**
+- **Amazon EC2, CloudFront, AWS Lambda, AWS S3, Athena, Apache Iceberg, and AWS Glue**
 - **Apache Cordova**
 - **RSpec, Capybara, Selenium, Cucumber**
 
